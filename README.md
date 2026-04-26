@@ -1,2 +1,0 @@
-# ADF
-to my practice
